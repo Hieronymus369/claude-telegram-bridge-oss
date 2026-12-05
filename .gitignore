@@ -1,0 +1,14 @@
+config.json
+bridge.log
+bridge.lock
+bridge.offset
+bridge.window_id
+bridge.vscode_session_jsonl
+launchd.stdout.log
+launchd.stderr.log
+__pycache__/
+*.pyc
+.DS_Store
+bridge.vscode_current_cwd
+/.claude/settings.local.json
+/.claude/settings.json

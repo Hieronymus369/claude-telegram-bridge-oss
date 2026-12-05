@@ -1,0 +1,5 @@
+{
+  "bot_token": "123456789:REPLACE_WITH_YOUR_BOT_TOKEN",
+  "chat_id": "REPLACE_WITH_YOUR_CHAT_ID",
+  "mode": "terminal"
+}

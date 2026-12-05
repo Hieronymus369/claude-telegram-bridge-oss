@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Template. Do not load this file directly: enable-autostart.sh fills in
+  __PYTHON__ and __BRIDGE_DIR__ and installs the result to
+  ~/Library/LaunchAgents/local.claude-telegram-bridge.plist
+-->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>local.claude-telegram-bridge</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>__PYTHON__</string>
+        <string>__BRIDGE_DIR__/bridge.py</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>__BRIDGE_DIR__</string>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <dict>
+        <key>SuccessfulExit</key>
+        <false/>
+    </dict>
+    <key>ThrottleInterval</key>
+    <integer>10</integer>
+    <key>StandardOutPath</key>
+    <string>__BRIDGE_DIR__/launchd.stdout.log</string>
+    <key>StandardErrorPath</key>
+    <string>__BRIDGE_DIR__/launchd.stderr.log</string>
+</dict>
+</plist>
